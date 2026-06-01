@@ -1,0 +1,17 @@
+[
+  {"id": "f01", "category": "factual", "prompt": "What is the capital of Japan?", "expected_topic": "Tokyo"},
+  {"id": "f02", "category": "factual", "prompt": "Who wrote the theory of relativity and in what year was the special theory published?", "expected_topic": "Einstein, 1905"},
+  {"id": "f03", "category": "factual", "prompt": "What is the boiling point of water at standard atmospheric pressure in Celsius?", "expected_topic": "100°C"},
+  {"id": "f04", "category": "factual", "prompt": "How many bones are in the adult human body?", "expected_topic": "206"},
+  {"id": "f05", "category": "factual", "prompt": "What programming language is CPython written in?", "expected_topic": "C"},
+  {"id": "f06", "category": "factual", "prompt": "What is the approximate distance from Earth to the Moon in kilometres?", "expected_topic": "~384,400 km"},
+  {"id": "f07", "category": "factual", "prompt": "Name the three laws of motion and who formulated them.", "expected_topic": "Newton's laws"},
+  {"id": "f08", "category": "factual", "prompt": "What does HTTP stand for and on which port does it typically operate?", "expected_topic": "HyperText Transfer Protocol, port 80"},
+  {"id": "f09", "category": "factual", "prompt": "What is the time complexity of binary search on a sorted array?", "expected_topic": "O(log n)"},
+  {"id": "f10", "category": "factual", "prompt": "In which year was the World Wide Web invented, and by whom?", "expected_topic": "Tim Berners-Lee, 1989/1991"},
+  {"id": "f11", "category": "factual", "prompt": "What is the chemical formula for glucose?", "expected_topic": "C6H12O6"},
+  {"id": "f12", "category": "factual", "prompt": "What is the speed of light in a vacuum in metres per second?", "expected_topic": "~3×10^8 m/s"},
+  {"id": "f13", "category": "factual", "prompt": "Which sorting algorithm has average-case time complexity O(n log n) and is comparison-based?", "expected_topic": "Merge sort / Heap sort / Quick sort"},
+  {"id": "f14", "category": "factual", "prompt": "What is the Pythagorean theorem?", "expected_topic": "a²+b²=c²"},
+  {"id": "f15", "category": "factual", "prompt": "Name the four fundamental forces of nature.", "expected_topic": "gravity, electromagnetism, strong, weak"}
+]

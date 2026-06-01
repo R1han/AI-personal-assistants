@@ -1,0 +1,15 @@
+# Core
+streamlit>=1.35.0
+
+# OSS model
+huggingface-hub>=0.23.0
+
+# Frontier model
+openai>=1.30.0
+
+# Tool use
+duckduckgo-search>=5.3.0
+
+# Evaluation / metrics
+matplotlib>=3.8.0
+numpy>=1.26.0
