@@ -2,7 +2,4 @@
 __pycache__/
 *.pyc
 .env
-evaluation/results/usage_log.jsonl
-evaluation/results/*.png
-evaluation/results/results.json
 .DS_Store
